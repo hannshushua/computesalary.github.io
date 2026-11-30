@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T21:37+08:00",
+  "updated_at": "2026-11-30T11:33+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -187,6 +187,21 @@
       "list": "https://bmes.site.nthu.edu.tw/p/403-1360-11-1.php?Lang=zh-tw",
       "items": [
         {
+          "title": "【116年寒假工讀徵求公告】 醫環館工讀登記，自即日起至115年12月16日(三) 12:00截止",
+          "url": "https://bmes.site.nthu.edu.tw/p/406-1360-319566,r11.php?Lang=zh-tw",
+          "date": null
+        },
+        {
+          "title": "【轉知】日本芝浦工業大學兩場活動",
+          "url": "https://bmes.site.nthu.edu.tw/p/406-1360-319563,r11.php?Lang=zh-tw",
+          "date": null
+        },
+        {
+          "title": "2026/12/02(三)｜ 醫環系博士候選人高沁楠公開演講，主題：Dual-head PET-based Range Verification in Proton Therapy 基於雙平板正子發射斷層掃描儀的質子治療射程驗證",
+          "url": "https://bmes.site.nthu.edu.tw/p/406-1360-319562,r11.php?Lang=zh-tw",
+          "date": null
+        },
+        {
           "title": "【公告】2027秋清華-加州大學爾灣分校UC, Irvine 3+2工程計畫申請公告，系截止收件:115/12/11 17:00前",
           "url": "https://bmes.site.nthu.edu.tw/p/406-1360-319232,r11.php?Lang=zh-tw",
           "date": null
@@ -210,26 +225,14 @@
           "title": "【修課規定】大學部學生提前畢業之學業成績優異標準修正(115.11.13公告)",
           "url": "https://bmes.site.nthu.edu.tw/p/406-1360-318597,r11.php?Lang=zh-tw",
           "date": null
-        },
-        {
-          "title": "2026/11/18(三)｜ 歡迎普瑞默生物科技股份有限公司黃雅瑤董事長兼執行長蒞臨演講｜主題：關於放射藥物，我說的其實是……",
-          "url": "https://bmes.site.nthu.edu.tw/p/406-1360-318397,r11.php?Lang=zh-tw",
-          "date": null
-        },
-        {
-          "title": "【招生】116學年度碩士甄試第二次放榜錄取名單",
-          "url": "https://bmes.site.nthu.edu.tw/p/450-1360-318324,c0.php?Lang=zh-tw",
-          "date": null
-        },
-        {
-          "title": "【招生】115學年度轉學生甄試招生公告(含簡章下載)",
-          "url": "https://bmes.site.nthu.edu.tw/p/450-1360-317970,c0.php?Lang=zh-tw",
-          "date": null
         }
       ],
-      "fetched_at": "2026-11-27T15:37+08:00",
+      "fetched_at": "2026-11-30T11:33+08:00",
       "error": null,
       "seen": [
+        "https://bmes.site.nthu.edu.tw/p/406-1360-319566,r11.php?Lang=zh-tw",
+        "https://bmes.site.nthu.edu.tw/p/406-1360-319563,r11.php?Lang=zh-tw",
+        "https://bmes.site.nthu.edu.tw/p/406-1360-319562,r11.php?Lang=zh-tw",
         "https://bmes.site.nthu.edu.tw/p/406-1360-319232,r11.php?Lang=zh-tw",
         "https://bmes.site.nthu.edu.tw/p/406-1360-318881,r11.php?Lang=zh-tw",
         "https://bmes.site.nthu.edu.tw/p/406-1360-318815,r11.php?Lang=zh-tw",
