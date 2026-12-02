@@ -314,7 +314,7 @@
         }
       ],
       "fetched_at": "2026-11-19T11:37+08:00",
-      "error": null,
+      "error": "HTTPSConnectionPool(host='www.imi.ncku.edu.tw', port=443): Max retries exceeded with url: /zh-hant/news/ (Caused by ResponseError('too many 502 error responses'))",
       "seen": [
         "https://www.imi.ncku.edu.tw/zh-hant/news/392",
         "https://www.imi.ncku.edu.tw/zh-hant/news/391",
