@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T15:07+08:00",
+  "updated_at": "2026-12-04T16:07+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -190,6 +190,11 @@
       "list": "https://bmes.site.nthu.edu.tw/p/403-1360-11-1.php?Lang=zh-tw",
       "items": [
         {
+          "title": "2026/12/09(三)｜歡迎本校諮商中心謝欣格諮商心理師蒞臨演講，主題：與壓力前行從逆境中尋找意義",
+          "url": "https://bmes.site.nthu.edu.tw/p/406-1360-320230,r11.php?Lang=zh-tw",
+          "date": null
+        },
+        {
           "title": "【春節實驗室清運】2026年春節前清運提醒及復運時間公告(115.12.01公告)",
           "url": "https://bmes.site.nthu.edu.tw/p/406-1360-319720,r11.php?Lang=zh-tw",
           "date": null
@@ -220,19 +225,15 @@
           "date": null
         },
         {
-          "title": "賀！本系王廷瑋教授指導碩士生蘇冠霖榮獲2026年「中國電機工程學會－青年論文獎」",
-          "url": "https://bmes.site.nthu.edu.tw/p/406-1360-318881,r11.php?Lang=zh-tw",
-          "date": null
-        },
-        {
           "title": "【招生】116學年入學碩士班「醫環系研究生聯合實驗室說明會」影片連結｜115.11.23公告",
           "url": "https://bmes.site.nthu.edu.tw/p/406-1360-318815,r11.php?Lang=zh-tw",
           "date": null
         }
       ],
-      "fetched_at": "2026-12-01T11:37+08:00",
+      "fetched_at": "2026-12-04T16:07+08:00",
       "error": null,
       "seen": [
+        "https://bmes.site.nthu.edu.tw/p/406-1360-320230,r11.php?Lang=zh-tw",
         "https://bmes.site.nthu.edu.tw/p/406-1360-319720,r11.php?Lang=zh-tw",
         "https://bmes.site.nthu.edu.tw/p/406-1360-319716,r11.php?Lang=zh-tw",
         "https://bmes.site.nthu.edu.tw/p/406-1360-319566,r11.php?Lang=zh-tw",
