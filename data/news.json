@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T18:25+08:00",
+  "updated_at": "2026-12-04T15:07+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -548,6 +548,11 @@
       "list": "https://www.cs.nycu.edu.tw/announcements/graduate",
       "items": [
         {
+          "title": "116學年度陽明交通大學碩士班甄試入學 資訊工程學系各所組第6階段備取生名單及報到注意事項",
+          "url": "https://www.cs.nycu.edu.tw/announcements/detail/14513",
+          "date": "2026-12-04"
+        },
+        {
           "title": "116學年度陽明交通大學碩士班甄試入學 資訊工程學系各所組第5階段備取生名單及報到注意事項",
           "url": "https://www.cs.nycu.edu.tw/announcements/detail/14489",
           "date": "2026-12-02"
@@ -581,16 +586,12 @@
           "title": "116學年度陽明交通大學碩士班甄試入學 資訊工程學系各所組第2階段備取生名單及報到注意事項",
           "url": "https://www.cs.nycu.edu.tw/announcements/detail/14464",
           "date": "2026-11-20"
-        },
-        {
-          "title": "116學年度陽明交通大學碩士班甄試入學 資訊工程學系各所組第1階段備取生名單及報到注意事項",
-          "url": "https://www.cs.nycu.edu.tw/announcements/detail/14459",
-          "date": "2026-11-18"
         }
       ],
-      "fetched_at": "2026-12-02T10:51+08:00",
+      "fetched_at": "2026-12-04T15:07+08:00",
       "error": null,
       "seen": [
+        "https://www.cs.nycu.edu.tw/announcements/detail/14513",
         "https://www.cs.nycu.edu.tw/announcements/detail/14489",
         "https://www.cs.nycu.edu.tw/announcements/detail/14483",
         "https://www.cs.nycu.edu.tw/announcements/detail/14482",
