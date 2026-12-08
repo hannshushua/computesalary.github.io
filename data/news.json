@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:07+08:00",
+  "updated_at": "2026-12-08T17:37+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -475,6 +475,11 @@
       "list": "https://ece.nycu.edu.tw/latestevent/index.aspx?Parser=9,3,24",
       "items": [
         {
+          "title": "115學年度國科會／教育部博士生獎學金分發結果",
+          "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2598",
+          "date": "2026-12-08"
+        },
+        {
           "title": "116學年度【電機學院碩士班聯招】甄試招生第四次備取遞補錄取名單",
           "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2597",
           "date": "2026-12-08"
@@ -508,16 +513,12 @@
           "title": "【全新宣傳影片】耀眼電機，跨域前行!",
           "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2588",
           "date": "2026-11-18"
-        },
-        {
-          "title": "中國電機工程學會115年度會士 李大嵩教授",
-          "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2584",
-          "date": "2026-11-06"
         }
       ],
-      "fetched_at": "2026-12-08T11:37+08:00",
+      "fetched_at": "2026-12-08T17:37+08:00",
       "error": null,
       "seen": [
+        "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2598",
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2597",
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2595",
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2594",
