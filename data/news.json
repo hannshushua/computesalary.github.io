@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T19:37+08:00",
+  "updated_at": "2026-12-08T11:37+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -474,6 +474,11 @@
       "list": "https://ece.nycu.edu.tw/latestevent/index.aspx?Parser=9,3,24",
       "items": [
         {
+          "title": "116學年度【電機學院碩士班聯招】甄試招生第四次備取遞補錄取名單",
+          "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2597",
+          "date": "2026-12-08"
+        },
+        {
           "title": "陽明交大電機學院「115年度自我評鑑合併評鑑」圓滿落幕 六大受評單位全數榮獲「優」等殊榮",
           "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2595",
           "date": "2026-12-07"
@@ -507,16 +512,12 @@
           "title": "中國電機工程學會115年度會士 李大嵩教授",
           "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2584",
           "date": "2026-11-06"
-        },
-        {
-          "title": "第70屆學術獎獲獎 - 王蒞君院長榮獲殊榮",
-          "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2582",
-          "date": "2026-11-06"
         }
       ],
-      "fetched_at": "2026-12-07T10:34+08:00",
+      "fetched_at": "2026-12-08T11:37+08:00",
       "error": null,
       "seen": [
+        "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2597",
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2595",
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2594",
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2593",
