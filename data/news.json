@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T11:37+08:00",
+  "updated_at": "2026-12-08T16:07+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -344,6 +344,11 @@
       "list": "https://imst.nsysu.edu.tw/p/403-1333-11-1.php?Lang=zh-tw",
       "items": [
         {
+          "title": "【公告】116學年度《碩士班考試入學》開始報名",
+          "url": "https://imst.nsysu.edu.tw/p/406-1333-387588,r11.php?Lang=zh-tw",
+          "date": "2026-12-08"
+        },
+        {
           "title": "【公告】2027年本校學生赴加州大學聖地牙哥分校暑期研究計畫開放申請",
           "url": "https://imst.nsysu.edu.tw/p/406-1333-387536,r11.php?Lang=zh-tw",
           "date": "2026-12-07"
@@ -377,16 +382,12 @@
           "title": "【公告】116年度中山大學醫科所碩士班招生資訊",
           "url": "https://imst.nsysu.edu.tw/p/406-1333-382580,r11.php?Lang=zh-tw",
           "date": "2026-09-22"
-        },
-        {
-          "title": "【公告】生醫科技系、生醫所、醫科所 三單位師生整併說明會",
-          "url": "https://imst.nsysu.edu.tw/p/406-1333-381422,r11.php?Lang=zh-tw",
-          "date": "2026-09-02"
         }
       ],
-      "fetched_at": "2026-12-07T19:37+08:00",
+      "fetched_at": "2026-12-08T16:07+08:00",
       "error": null,
       "seen": [
+        "https://imst.nsysu.edu.tw/p/406-1333-387588,r11.php?Lang=zh-tw",
         "https://imst.nsysu.edu.tw/p/406-1333-387536,r11.php?Lang=zh-tw",
         "https://imst.nsysu.edu.tw/p/406-1333-386890,r11.php?Lang=zh-tw",
         "https://imst.nsysu.edu.tw/p/406-1333-386066,r11.php?Lang=zh-tw",
