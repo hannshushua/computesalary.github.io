@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T17:37+08:00",
+  "updated_at": "2026-12-09T16:47+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -485,11 +485,6 @@
           "date": "2026-12-08"
         },
         {
-          "title": "陽明交大電機學院「115年度自我評鑑合併評鑑」圓滿落幕 六大受評單位全數榮獲「優」等殊榮",
-          "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2595",
-          "date": "2026-12-07"
-        },
-        {
           "title": "【勤英講座：改變人生的刀與定義生命的刀】115.12.11. 歡迎師生踴躍報名",
           "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2594",
           "date": "2026-12-01"
@@ -513,9 +508,14 @@
           "title": "【全新宣傳影片】耀眼電機，跨域前行!",
           "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2588",
           "date": "2026-11-18"
+        },
+        {
+          "title": "中國電機工程學會115年度會士 李大嵩教授",
+          "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2584",
+          "date": "2026-11-06"
         }
       ],
-      "fetched_at": "2026-12-08T17:37+08:00",
+      "fetched_at": "2026-12-09T16:47+08:00",
       "error": null,
       "seen": [
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2598",
@@ -556,6 +556,11 @@
       "list": "https://www.cs.nycu.edu.tw/announcements/graduate",
       "items": [
         {
+          "title": "116學年度陽明交通大學碩士班甄試入學 資訊工程學系各所組第7階段備取生名單及報到注意事項",
+          "url": "https://www.cs.nycu.edu.tw/announcements/detail/14516",
+          "date": "2026-12-09"
+        },
+        {
           "title": "116學年度陽明交通大學碩士班甄試入學 資訊工程學系各所組第6階段備取生名單及報到注意事項",
           "url": "https://www.cs.nycu.edu.tw/announcements/detail/14513",
           "date": "2026-12-04"
@@ -589,16 +594,12 @@
           "title": "116學年度陽明交通大學碩士班甄試入學 資訊工程學系各所組第3階段備取生名單及報到注意事項",
           "url": "https://www.cs.nycu.edu.tw/announcements/detail/14465",
           "date": "2026-11-25"
-        },
-        {
-          "title": "116學年度陽明交通大學碩士班甄試入學 資訊工程學系各所組第2階段備取生名單及報到注意事項",
-          "url": "https://www.cs.nycu.edu.tw/announcements/detail/14464",
-          "date": "2026-11-20"
         }
       ],
-      "fetched_at": "2026-12-04T15:07+08:00",
+      "fetched_at": "2026-12-09T16:47+08:00",
       "error": null,
       "seen": [
+        "https://www.cs.nycu.edu.tw/announcements/detail/14516",
         "https://www.cs.nycu.edu.tw/announcements/detail/14513",
         "https://www.cs.nycu.edu.tw/announcements/detail/14489",
         "https://www.cs.nycu.edu.tw/announcements/detail/14483",
