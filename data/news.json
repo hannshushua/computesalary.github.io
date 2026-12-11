@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T15:37+08:00",
+  "updated_at": "2026-12-11T16:07+08:00",
   "schools": [
     {
       "id": "ntu-bime",
@@ -506,17 +506,17 @@
           "date": "2026-11-19"
         },
         {
-          "title": "【全新宣傳影片】耀眼電機，跨域前行!",
-          "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2588",
-          "date": "2026-11-18"
-        },
-        {
           "title": "中國電機工程學會115年度會士 李大嵩教授",
           "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2584",
           "date": "2026-11-06"
+        },
+        {
+          "title": "第70屆學術獎獲獎 - 王蒞君院長榮獲殊榮",
+          "url": "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2582",
+          "date": "2026-11-06"
         }
       ],
-      "fetched_at": "2026-12-09T16:47+08:00",
+      "fetched_at": "2026-12-11T16:07+08:00",
       "error": null,
       "seen": [
         "https://ece.nycu.edu.tw/latestevent/Details.aspx?Parser=9,3,24,,,,2598",
